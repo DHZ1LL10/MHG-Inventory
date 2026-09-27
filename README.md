@@ -8,6 +8,9 @@
 
 # 🏗️ Sistema de Inventario MHG
 
+> ⚠️ **Portfolio status:** This public repository currently documents the system architecture and implementation plan. The full application source is not yet published here; sections describing infrastructure and CI/CD represent the target architecture until the corresponding code is released.
+
+
 ## Descripción General
 
 Sistema de gestión de inventario de materiales para talleres y salas de exhibición. Permite registrar entradas y salidas de materiales, asociarlas a obras específicas y controlar el acceso por rol de usuario. Está diseñado para operar desde tablets en campo, con una interfaz web progresiva (PWA) que funciona incluso con conectividad limitada. Lo usan operadores de taller, personal de exhibición y administradores que necesitan trazabilidad completa del inventario.
